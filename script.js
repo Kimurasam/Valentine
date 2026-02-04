@@ -3,8 +3,8 @@ const textToType = "Beth... will you be my Valentine? 🌹";
 const typingSpeed = 80;
 
 // EmailJS Config (REPLACE WITH YOUR KEYS)
-const SERVICE_ID = "YOUR_SERVICE_ID";
-const TEMPLATE_ID = "YOUR_TEMPLATE_ID";
+const SERVICE_ID = "service_wdji9na";
+const TEMPLATE_ID = "template_lrddzgn";
 
 // --- GIF PATHS ---
 const gifs = {
