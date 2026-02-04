@@ -1,0 +1,92 @@
+/* --- RESET & FONTS --- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    height: 100vh; width: 100vw; 
+    overflow: hidden; /* Prevents scrollbars */
+    font-family: 'Fredoka', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+    display: flex; justify-content: center; align-items: center; text-align: center;
+    touch-action: manipulation; /* Improves touch response on mobile */
+}
+
+/* --- FLOATING BACKGROUND --- */
+.floating-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: hidden; z-index: -1; }
+.floating-bg span {
+    position: absolute; bottom: -50px; font-size: 30px;
+    animation: floatUp 15s linear infinite; opacity: 0.5;
+}
+.floating-bg span:nth-child(1) { left: 10%; animation-duration: 8s; font-size: 40px; }
+.floating-bg span:nth-child(2) { left: 20%; animation-duration: 12s; }
+.floating-bg span:nth-child(3) { left: 35%; animation-duration: 10s; font-size: 50px; }
+.floating-bg span:nth-child(4) { left: 50%; animation-duration: 14s; }
+.floating-bg span:nth-child(5) { left: 65%; animation-duration: 9s; font-size: 45px; }
+
+@keyframes floatUp {
+    0% { transform: translateY(0) rotate(0deg); opacity: 0.6; }
+    100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+/* --- TEXT & CARD --- */
+h1 { font-family: 'Pacifico', cursive; color: #ff005d; font-size: 3rem; text-shadow: 2px 2px 0px white; }
+p { font-size: 1.2rem; color: #555; margin-top: 10px; }
+
+.bouncy-text { animation: bounce 2s infinite; }
+@keyframes bounce { 0%, 20%, 50%, 80%, 100% {transform: translateY(0);} 40% {transform: translateY(-20px);} 60% {transform: translateY(-10px);} }
+
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px; border-radius: 30px;
+    box-shadow: 0 10px 40px rgba(255, 0, 93, 0.3);
+    width: 90%; max-width: 380px; position: relative;
+    border: 4px solid white; transform: rotate(-2deg);
+    transition: all 0.3s ease;
+}
+.card-crown { font-size: 3rem; position: absolute; top: -35px; left: 50%; transform: translateX(-50%); z-index: 10; }
+
+.gif-container {
+    height: 150px; display: flex; justify-content: center; align-items: center; margin-bottom: 10px;
+}
+.gif-container img { height: 100%; object-fit: contain; }
+
+/* --- BUTTONS --- */
+.buttons {
+    display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 15px;
+}
+
+button {
+    padding: 15px 30px; font-size: 1.2rem; border: none; border-radius: 50px; cursor: pointer;
+    font-family: 'Fredoka', sans-serif; font-weight: 600; 
+    transition: transform 0.2s;
+    z-index: 100; /* Ensures buttons are clickable */
+}
+button:active { transform: scale(0.9); }
+
+#start-btn { background: #ff4d6d; color: white; box-shadow: 0 5px 0 #c9184a; }
+#yes-btn { background: #38b000; color: white; box-shadow: 0 5px 0 #008000; }
+
+#no-btn { 
+    background: #ffbd00; color: white; box-shadow: 0 5px 0 #cc9900; 
+    transition: all 0.2s ease; /* Smooth movement */
+    position: relative; 
+}
+
+/* --- VIDEO --- */
+.video-frame {
+    width: 100%; margin: 20px 0; border: 5px solid white; border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15); background: white; overflow: hidden;
+    transform: rotate(3deg);
+}
+.sticker-video { width: 100%; display: block; }
+
+/* --- UTILITIES --- */
+.emoji-drop { position: fixed; top: -50px; font-size: 30px; animation: fall linear forwards; z-index: 999; pointer-events: none; }
+@keyframes fall { to { transform: translateY(110vh); } }
+.hidden { display: none !important; }
+.active { display: flex !important; }
+
+.rain-overlay {
+    position: absolute; top:0; left:0; width:100%; height:100%;
+    background: url('https://media.giphy.com/media/t7Qb8655Z1oHF4DK8h/giphy.gif') center/cover;
+    opacity: 0.2; mix-blend-mode: screen; pointer-events: none;
+}

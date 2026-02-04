@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For Beth😙 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+    
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            // !!! REPLACE WITH YOUR PUBLIC KEY !!!
+            emailjs.init("YOUR_PUBLIC_KEY"); 
+        })();
+    </script>
+</head>
+<body>
+
+    <div class="floating-bg">
+        <span>❤️</span><span>💖</span><span>🌹</span><span>🧸</span><span>✨</span>
+        <span>❤️</span><span>💖</span><span>🌹</span><span>🧸</span><span>✨</span>
+    </div>
+
+    <div id="intro-screen" class="screen active">
+        <h1 class="bouncy-text">Hey Kamamy! 👋</h1>
+        <p class="cute-subtext">I have a question...</p>
+        <button id="start-btn" class="pulse-btn">Tap to Open 💌</button>
+    </div>
+
+    <div id="proposal-screen" class="screen hidden">
+        <div class="card sticker-card">
+            <div class="card-crown">👑</div>
+            
+            <div class="gif-container">
+                <img id="gif-state" src="gifs/0.gif" alt="Cute Bear">
+            </div>
+
+            <div class="typewriter">
+                <h2 id="typewriter-text"></h2>
+            </div>
+            
+            <div class="buttons">
+                <button id="yes-btn">YES! 😍</button>
+                <button id="no-btn">No 🙈</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="sad-screen" class="screen hidden">
+        <div class="rain-overlay"></div>
+        <img src="gifs/sad.gif" style="width: 150px; margin-bottom: 20px;">
+        <h1>It's okay... 💔</h1>
+        <p style="color: white;">I understand.</p>
+    </div>
+
+<div id="success-screen" class="screen hidden">
+        <div class="confetti-container" id="confetti-zone"></div>
+        
+        <div class="card success-card">
+            
+            <img src="gifs/yes.gif" style="width: 120px; margin-bottom: 20px;">
+            
+            <h1>YAYYY! 🎉</h1>
+            <p>Best. Valentine. Ever.</p>
+            
+            <div class="img-frame">
+                <img src="gifs/us.gif" class="sticker-gif" alt="Cuddles">
+            </div>
+
+            <div class="date-details">
+                <h3>💖 We will plan it 💖</h3>
+                <p>📅 Feb 14th </p>
+                <p>You have made me the happiest person everrr😙😙</p>
+            </div>
+        </div>
+    </div>
+    </div>
+    <audio id="audio-main" loop><source src="music/Calum Scott - You Are The Reason (Lyrics) - Unique Sound.mp3" type="audio/mpeg"></audio>
+    <audio id="audio-yes"><source src="music/Nyau iriaga mbia [lyrics]- Muriithi John Walker - Joseph Mburu.mp3" type="audio/mpeg"></audio>
+    <audio id="audio-no"><source src="music/Chord Overstreet - Hold On (Lyrics) - Taj Tracks.mp3" type="audio/mpeg"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
